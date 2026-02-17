@@ -1,16 +1,23 @@
-## Hi there 👋
+# About Me
 
-<!--
-**ANELEMABASO/ANELEMABASO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m ANELEMABASO.
 
-Here are some ideas to get you started:
+I’m a BSc Informatics student with a strong interest in Artificial Intelligence, data science, and fintech innovation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I hold certifications in Python, Unix, and Machine Learning training, and I actively participate in competitive innovation challenges.
+
+🏆 Achievements:m
+- Participant – Tswana Versity Hackathon
+
+I’m currently building AI solutions focused on credit risk modeling, small business growth, and financial inclusion in banking.
+
+Technical Skills:
+- c++
+- Python
+- Machine Learning
+- Data Analysis
+- Git & Unix
+- Problem Solving & Innovation
+
+My goal is to develop intelligent, ethical, and impactful AI systems that solve real-world financial challenges.
+

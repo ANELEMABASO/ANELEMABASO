@@ -18,6 +18,16 @@ Technical Skills:
 - Data Analysis
 - Git & Unix
 - Problem Solving & Innovation
+<details>
+<summary>My top THINGS-TO-RANK</summary>
+| Rank | THING-TO-RANK |
+|-----:|---------------|
+|     1|     c++          |
+|     2|    Python           |
+|     3|    Macnine learning|
+|     4|    Unix   |
+|     5|   SQL   |
+</details open>
 
 My goal is to develop intelligent, ethical, and impactful AI systems that solve real-world financial challenges.
 
